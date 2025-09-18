@@ -1,0 +1,63 @@
+/* General app background */
+body {
+    background-color: #f9fafc;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #333333;
+}
+
+/* Title styling */
+h1 {
+    color: #4a90e2;
+    text-align: center;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #4a90e2;
+}
+
+/* Info / warning / success messages */
+.stAlert {
+    border-radius: 12px;
+    font-size: 16px;
+}
+
+/* Text area styling */
+textarea {
+    border: 2px solid #4a90e2 !important;
+    border-radius: 10px !important;
+    padding: 10px !important;
+    font-size: 15px !important;
+}
+
+/* Button styling */
+.stButton>button {
+    background-color: #4a90e2;
+    color: white;
+    border-radius: 12px;
+    padding: 10px 20px;
+    font-size: 16px;
+    font-weight: bold;
+    transition: 0.3s;
+    border: none;
+}
+
+.stButton>button:hover {
+    background-color: #357ABD;
+    transform: scale(1.05);
+    cursor: pointer;
+}
+
+/* Prediction results */
+.success {
+    background-color: #e9f9ee;
+    border-left: 6px solid #34a853;
+    padding: 12px;
+    border-radius: 10px;
+    font-size: 16px;
+}
+
+.error {
+    background-color: #fde8e8;
+    border-left: 6px solid #d93025;
+    padding: 12px;
+    border-radius: 10px;
+    font-size: 16px;
+}
